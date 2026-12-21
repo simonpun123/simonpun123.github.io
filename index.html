@@ -1,269 +1,352 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <title>Simon Pun's Homepage</title>
-        <meta charset='UTF-8'/>
-        <meta name="description" content="Simon Pun's Homepage" />
-        <link href="style2.css" rel="stylesheet" media="all" type="text/css" />
-    </head>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simon Pun — Quantitative Researcher</title>
+<meta name="description" content="Simon Pun — Quantitative Research Analyst at Qube Research &amp; Technologies, Hong Kong. Mathematics PhD; multiscale methods, machine learning and financial modeling.">
+<link rel="canonical" href="https://simonpun123.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Simon Pun — Quantitative Researcher">
+<meta property="og:description" content="Quantitative Research Analyst at Qube Research &amp; Technologies, Hong Kong. Mathematics PhD; multiscale methods, machine learning and financial modeling.">
+<meta property="og:url" content="https://simonpun123.github.io/">
+<meta property="og:image" content="https://simonpun123.github.io/IMG-4142.JPG">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Simon Pun","jobTitle":"Quantitative Research Analyst","worksFor":{"@type":"Organization","name":"Qube Research & Technologies"},"address":{"@type":"PostalAddress","addressLocality":"Hong Kong SAR"},"url":"https://simonpun123.github.io/","sameAs":["https://scholar.google.com/citations?user=pCDZqxAAAAAJ","https://www.linkedin.com/in/simon-pun-751965107","https://mathscinet.ams.org/mathscinet/MRAuthorID/1223154","https://genealogy.math.ndsu.nodak.edu/id.php?id=252913"]}
+</script>
+<style>
+:root{--bg:#fbfaf7;--surface:#fff;--text:#1c1e21;--muted:#5b6068;--accent:#8a4b12;--link:#1756a9;--border:#e3ded2;--chip:#f1ead9;--shadow:0 1px 4px rgba(0,0,0,.06)}
+@media (prefers-color-scheme:dark){:root{--bg:#14161a;--surface:#1d2026;--text:#e8e6e1;--muted:#a7abb3;--accent:#e0a458;--link:#7db3f0;--border:#33373f;--chip:#2a2e36;--shadow:none}}
+html[data-theme="light"]{--bg:#fbfaf7;--surface:#fff;--text:#1c1e21;--muted:#5b6068;--accent:#8a4b12;--link:#1756a9;--border:#e3ded2;--chip:#f1ead9}
+html[data-theme="dark"]{--bg:#14161a;--surface:#1d2026;--text:#e8e6e1;--muted:#a7abb3;--accent:#e0a458;--link:#7db3f0;--border:#33373f;--chip:#2a2e36;--shadow:none}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 Georgia,"Times New Roman",serif}
+a{color:var(--link);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+nav{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--border);font-family:-apple-system,"Segoe UI",sans-serif;font-size:15px}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:10px 20px}
+nav .brand{font-weight:700;color:var(--text);margin-right:auto}
+nav button{background:none;border:1px solid var(--border);border-radius:999px;color:var(--text);padding:4px 12px;cursor:pointer;font:inherit;font-size:14px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{padding:44px 0 8px}
+.hero{display:grid;grid-template-columns:1fr 360px;gap:36px;align-items:start}
+h1{font-size:42px;margin:0 0 6px;line-height:1.15}
+.role{font-size:20px;margin:0;color:var(--muted)}
+.role a{color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+.interests{margin:18px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px;font-family:-apple-system,"Segoe UI",sans-serif;font-size:14px}
+.interests li{background:var(--chip);border-radius:999px;padding:4px 12px}
+.profiles{margin:22px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:10px;font-family:-apple-system,"Segoe UI",sans-serif;font-size:15px}
+.profiles a{border:1px solid var(--border);background:var(--surface);border-radius:8px;padding:7px 14px;box-shadow:var(--shadow)}
+figure{margin:0}
+figure img{width:100%;height:auto;border-radius:10px;display:block}
+figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+section{padding:30px 0 6px;border-top:1px solid var(--border);margin-top:34px;scroll-margin-top:64px}
+h2{font-size:26px;margin:0 0 14px}
+h3{font-size:19px;margin:22px 0 8px}
+.status{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:10px 16px;box-shadow:var(--shadow)}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 6px;font-family:-apple-system,"Segoe UI",sans-serif;font-size:15px}
+.controls input[type="search"],.controls select{background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px 12px;font:inherit}
+.controls input[type="search"]{flex:1;min-width:200px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px;font-family:-apple-system,"Segoe UI",sans-serif;font-size:14px}
+.chips button{background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:999px;padding:5px 14px;cursor:pointer;font:inherit}
+.chips button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+#pub-count{color:var(--muted);font-size:14px;font-family:-apple-system,"Segoe UI",sans-serif}
+ol.pubs{padding-left:26px}
+ol.pubs li{margin:0 0 16px}
+ol.pubs .title{font-style:italic;color:var(--accent)}
+ol.pubs .meta{display:block;font-size:15px;color:var(--muted);margin-top:2px}
+ol.pubs .meta a{margin-right:14px}
+.copy-bib{background:none;border:none;color:var(--link);cursor:pointer;font:inherit;font-size:15px;padding:0}
+.copy-bib:hover{text-decoration:underline}
+.table-scroll{overflow-x:auto}
+table{border-collapse:collapse;min-width:560px}
+td{padding:5px 18px 5px 0;vertical-align:top}
+td:first-child{white-space:nowrap;color:var(--muted)}
+.links{columns:2;column-gap:40px;padding-left:20px}
+.links li{margin-bottom:8px;break-inside:avoid}
+blockquote{margin:0 0 14px;padding-left:16px;border-left:3px solid var(--border)}
+blockquote footer{color:var(--muted);font-size:15px}
+.site-footer{margin:44px 0 0;padding:20px 0 36px;border-top:1px solid var(--border);color:var(--muted);font-size:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr}
+  figure{max-width:420px}
+  h1{font-size:34px}
+  nav .wrap{gap:12px;flex-wrap:wrap}
+  .links{columns:1}
+}
+@media print{
+  nav,.controls,.chips,.copy-bib{display:none}
+  body{background:#fff;color:#000;font-size:12pt}
+  section{border:none;margin-top:12px;padding-top:8px}
+}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">Simon Pun</a>
+    <a href="#quotes">Quotes</a>
+    <a href="#about">About</a>
+    <a href="#publications">Publications</a>
+    <a href="#teaching">Teaching</a>
+    <a href="#links">Links</a>
+    <button id="theme-toggle" type="button" aria-label="Toggle dark mode">Dark</button>
+  </div>
+</nav>
 
-<!--<body style="background-color: #E6E6FA"> -->
+<div class="wrap" id="top">
+<header>
+  <div class="hero">
+    <div>
+      <h1>Simon Pun</h1>
+      <p class="role">Quantitative Research Analyst<br>
+      <a href="https://www.qube-rt.com/">Qube Research &amp; Technologies</a><br>
+      Hong Kong SAR</p>
+      <ul class="interests" aria-label="Research interests">
+        <li>Multiscale methods</li>
+        <li>Machine learning</li>
+        <li>Financial modeling</li>
+      </ul>
+      <ul class="profiles">
+        <li><a href="https://scholar.google.com/citations?user=pCDZqxAAAAAJ&amp;hl=zh-TW">Google Scholar</a></li>
+        <li><a href="https://www.linkedin.com/in/simon-pun-751965107">LinkedIn</a></li>
+        <li><a href="https://mathscinet.ams.org/mathscinet/MRAuthorID/1223154">MathSciNet</a></li>
+        <li><a href="https://genealogy.math.ndsu.nodak.edu/id.php?id=252913">Math Genealogy</a></li>
+      </ul>
+    </div>
+    <figure>
+      <img src="IMG-4142.JPG" alt="Simon Pun with Gilbert Strang at SIAM AN18, Portland, Oregon" width="1200" height="900">
+      <figcaption>Left: Me; Right: <a href="https://www-math.mit.edu/~gs/">Gilbert Strang</a>; at SIAM AN18, Portland OR</figcaption>
+    </figure>
+  </div>
+</header>
 
-    <body>
-        
-        <div id="left">
-            
-            <img src="IMG-4142.JPG" alt="Myself" title="Myself" style="width:400px;height:300px;"/>
-            <p class="caption">Left: Me; Right: <a href = "http://www-math.mit.edu/~gs/" style="color:blue">Gilbert Strang;</a> At SIAM AN18, Portland OR</p>
-        </div>
-        
-        <div id="right">
-            <div id="main">
-                <h2>Simon Pun</h2>
-                <div class="address">
-			<p> Quantitative Research Analyst </p>
-                        <p> <a href="https://www.qube-rt.com/" style="color:blue"> Qube Research & Technologies </a></p>
-                        <p> Hong Kong SAR </p>
-                </div>
-                
-                <div class="cv">
-		    <p>MathSciNet: <a href="https://mathscinet.ams.org/mathscinet/MRAuthorID/1223154" style="color:blue">Click here</a></p>
-		    <p>Math Genealogy Project: <a href="https://genealogy.math.ndsu.nodak.edu/id.php?id=252913" style="color:blue">Click here</a></p>
-		    <p>Google Scholar: <a href="https://scholar.google.com/citations?user=pCDZqxAAAAAJ&hl=zh-TW" style="color:blue"> Click here </a> </p>
-		    <p>LinkedIn: <a href="https://www.linkedin.com/in/simon-pun-751965107" style="color:blue"> Click here </a> </p>
- </div>
-            </div>
+<section id="quotes">
+  <h2>Quotes</h2>
+  <blockquote>In mathematics you don't understand things. You just get used to them.
+    <footer>— <a href="https://en.wikipedia.org/wiki/John_von_Neumann">John von Neumann</a></footer></blockquote>
+  <blockquote>What is important is to deeply understand things and their relations to each other. This is where intelligence lies. The fact of being quick or slow isn't really relevant.
+    <footer>— <a href="https://en.wikipedia.org/wiki/Laurent_Schwartz">Laurent Schwartz</a></footer></blockquote>
+  <blockquote>Learn the rules like a pro, so you can break the rules like an artist.
+    <footer>— <a href="https://en.wikipedia.org/wiki/Pablo_Picasso">Pablo Picasso</a></footer></blockquote>
+  <blockquote>Happy wife, happy life!</blockquote>
+</section>
 
-            <hr>
-            <b> Quotes </b>
-            <ul>
-              <!--  <li> One can know everything about a matrix if one knows the spectrum of this matrix. </li>
-                <li> Rewriting the equation does not critically change the solution, but it can help our understanding. </li> 
-                <li> A great discovery solves a great problem but there is a grain of disvoery in the solution of any problem. </li> -->
-		<li> In mathematics you don't understand things. You just get used to them. <i> - <a href = "https://en.wikipedia.org/wiki/John_von_Neumann" style="color:blue"> John von Neumann </a> </i> </li>
-		<li> What is important is to deeply understand things and their relations to each other. This is where intelligence lies. The fact of being quick or slow isn't really relevant. <i> - <a href ="https://en.wikipedia.org/wiki/Laurent_Schwartz" style="color:blue"> Laurent Schwartz </a> </i> </li>
-		<li> Learn the rules like a pro, so you can break the rules like an artist. <i> - <a href="https://en.wikipedia.org/wiki/Pablo_Picasso" style="color:blue"> Pablo Picasso </a> </i> </li>
-		<li> Happy wife, happy life! </li>                
-            </ul>
-        </div>
+<section id="about">
+  <h2>About Me</h2>
+  <p>Simon is an ordinary person, who tries to be almost right in his life; he was born and raised in <a href="https://en.wikipedia.org/wiki/Macau">Macau</a> (the former and the last colony of Portugal).
+  He is a first-generation college student in his family of origin. He traveled to <a href="https://en.wikipedia.org/wiki/Beijing">Beijing</a> in 2011 and started studying mathematics since then.
+  In 2015, he came to <a href="https://en.wikipedia.org/wiki/Hong_Kong">Hong Kong</a> to continue his journey of PhD in mathematics.
+  His career started in <a href="https://en.wikipedia.org/wiki/College_Station,_Texas">College Station TX</a>.
+  He aims at understanding the real and yet complex world, on which he desires to make an impact, through his mathematical knowledge and expertise.
+  Currently, he focuses on Financial Modeling from a more practical and realistic perspective. As a quantitative researcher, he tries to leverage the right amount of science to make considerable revenue.</p>
+  <p class="status"><strong>Current Teaching Activities:</strong> No Teaching in 2026 Winter.</p>
+</section>
 
+<section id="publications">
+  <h2>Academic Publications</h2>
+  <p>Since 2017, Simon has published 20 research papers in different academic journals. Most of them are probably more useful to their authors than to anyone else.
+  Still, he would like to thank all of his advisors and collaborators with whom he worked for their guidance and help.</p>
 
-        <div id="mbcenter">
-	    <p> &nbsp </p>
-            <p> &nbsp </p>
-            <p> &nbsp </p>
-            
-            <hr>
-            <b> Current Teaching Activities </b>
-            <ul>
-                <li>
-			No Teaching in 2026 Winter. 
-                </li>
-            </ul>
-            <hr>
-            <b> About Me </b>
-	<p>  &nbsp </p>
- 
-Simon is an ordinary person, who tries to be almost right in his life; he was born and raised in <a href="https://en.wikipedia.org/wiki/Macau" style="color:blue">Macau</a> (the former and the last colony of Portugal). 
-He is a first-generation college student in his family of origin. He traveled to <a href="https://en.wikipedia.org/wiki/Beijing" style="color:blue">Beijing</a> in 2011 and started studying mathematics since then.
-In 2015, he came to <a href="https://en.wikipedia.org/wiki/Hong_Kong" style="color:blue">Hong Kong</a> to continue his journey of PhD in mathematics. 
-His career started in <a href="https://en.wikipedia.org/wiki/College_Station,_Texas" style="color:blue">College Station TX</a>. 
-He aims at understanding the real and yet complex world, on which he desires to make an impact, through his mathematical knowledge and expertise. 
-Currently, he focuses on Financial Modeling from a more practical and realistic perspective. As a quantitative researcher, he tries to leverage right amount of science to 
-make considerable revenue. 		
+  <div class="controls">
+    <input type="search" id="pub-search" placeholder="Search title, author, journal…" aria-label="Search publications">
+    <label>Year
+      <select id="pub-year" aria-label="Filter by year">
+        <option value="">All</option>
+        <option>2024</option><option>2023</option><option>2022</option><option>2021</option>
+        <option>2020</option><option>2019</option><option>2017</option>
+      </select>
+    </label>
+  </div>
+  <div class="chips" role="group" aria-label="Filter by topic">
+    <button type="button" data-topic="" aria-pressed="true">All topics</button>
+    <button type="button" data-topic="multiscale" aria-pressed="false">Multiscale / GMsFEM</button>
+    <button type="button" data-topic="ml" aria-pressed="false">Machine learning</button>
+    <button type="button" data-topic="poroelasticity" aria-pressed="false">Poroelasticity</button>
+    <button type="button" data-topic="wave-flow" aria-pressed="false">Wave &amp; flow</button>
+  </div>
+  <p id="pub-count" aria-live="polite"></p>
 
-            
-            <hr>
-            <b> Academic Publications </b>
-		<p>  &nbsp </p>
+  <ol class="pubs" id="pub-list">
+    <li data-year="2017" data-topic="multiscale wave-flow" data-bib="chung2017goal">E. Chung, S. Pollock and S.-M. Pun. <span class="title">Goal-oriented adaptivity of mixed GMsFEM for flows in heterogeneous media.</span> Computer Methods in Applied Mechanics and Engineering, 323 (2017), pp.151-173.
+      <span class="meta"><a href="https://doi.org/10.1016/j.cma.2017.05.019">doi:10.1016/j.cma.2017.05.019</a><button type="button" class="copy-bib">Copy BibTeX</button></span></li>
+    <li data-year="2019" data-topic="multiscale" data-bib="chung2019adaptive">E. Chung, S.-M. Pun and Z. Zhang. <span class="title">An adaptive dynamically low-dimensional approximation method for multiscale stochastic diffusion equations.</span> Journal of Computational and Applied Mathematics, 356 (2019), pp.302-313.
+      <span class="meta"><a href="https://doi.org/10.1016/j.cam.2019.02.004">doi:10.1016/j.cam.2019.02.004</a><button type="button" class="copy-bib">Copy BibTeX</button></span></li>
+    <li data-year="2020" data-topic="multiscale poroelasticity" data-bib="altmann2020poroelasticity">R. Altmann, E. Chung, R. Maier, D. Peterseim and S.-M. Pun. <span class="title">Computational multiscale methods for linear heterogeneous poroelasticity.</span> Journal of Computational Mathematics 38 (1) 2020, 41-57.
+      <span class="meta"><a href="https://doi.org/10.4208/jcm.1902-m2018-0186">doi:10.4208/jcm.1902-m2018-0186</a><button type="button" class="copy-bib">Copy BibTeX</button></span></li>
+    <li data-year="2019" data-topic="multiscale" data-bib="chung2019online">E. Chung, S. Pollock and S.-M. Pun. <span class="title">Online basis construction for goal-oriented adaptivity in the generalized multiscale finite element method.</span> Journal of Computational Physics, 393 (2019), pp.59-73.
+      <span class="meta"><a href="https://doi.org/10.1016/j.jcp.2019.05.009">doi:10.1016/j.jcp.2019.05.009</a><button type="button" class="copy-bib">Copy BibTeX</button></span></li>
+    <li data-year="2019" data-topic="multiscale poroelasticity" data-bib="fu2019poroelasticity">S. Fu, R. Altmann, E. Chung, R. Maier, D. Peterseim and S.-M. Pun. <span class="title">Computational multiscale methods for linear poroelasticity with high contrast.</span> Journal of Computational Physics, 395 (2019), pp.286-297.
+      <span class="meta"><a href="https://doi.org/10.1016/j.jcp.2019.06.027">doi:10.1016/j.jcp.2019.06.027</a><button type="button" class="copy-bib">Copy BibTeX</button></span></li>
+    <li data-year="2019" data-topic="multiscale" data-bib="chung2019enrichment">E. Chung and S.-M. Pun. <span class="title">Online adaptive basis enrichment for mixed CEM-GMsFEM.</span> Multiscale Modeling &amp; Simulation 17 (4) 2019, 1103-1122.
+      <span class="meta"><a href="https://doi.org/10.1137/18M1222995">doi:10.1137/18M1222995</a><button type="button" class="copy-bib">Copy BibTeX</button></span></li>
+    <li data-year="2020" data-topic="multiscale wave-flow" data-bib="chung2020wave">E. Chung and S.-M. Pun. <span class="title">Computational multiscale methods for first-order wave equation using mixed CEM-GMsFEM.</span> Journal of Computational Physics 409, 109359, 2020.
+      <span class="meta"><a href="https://doi.org/10.1016/j.jcp.2020.109359">doi:10.1016/j.jcp.2020.109359</a><button type="button" class="copy-bib">Copy BibTeX</button></span></li>
+    <li data-year="2021" data-topic="multiscale wave-flow" data-bib="chung2021stokes">E. Chung, J. Hu, and S.-M. Pun. <span class="title">Convergence of the CEM-GMsFEM for Stokes flows in heterogeneous perforated domains.</span> Journal of Computational and Applied Mathematics 389 (2021), 113327.
+      <span class="meta"><button type="button" class="copy-bib">Copy BibTeX</button></span></li>
+    <li data-year="2021" data-topic="multiscale ml" data-bib="chung2021deeplearning">E. Chung, W.-T. Leung, S.-M. Pun, and Z.-C. Zhang. <span class="title">A multi-stage deep learning based algorithm for multiscale model reduction.</span> Journal of Computational and Applied Mathematics (2021), 113506.
+      <span class="meta"><a href="https://doi.org/10.1016/j.cam.2021.113506">doi:10.1016/j.cam.2021.113506</a><button type="button" class="copy-bib">Copy BibTeX</button></span></li>
+    <li data-year="2021" data-topic="multiscale wave-flow" data-bib="chetverushkin2021quasigas">B. Chetverushkin, E. Chung, Y. Efendiev, S.-M. Pun, and Z.-C. Zhang. <span class="title">Computational multiscale methods for quasi-gas dynamic equations.</span> Journal of Computational Physics (2021), 110352.
+      <span class="meta"><a href="https://doi.org/10.1016/j.jcp.2021.110352">doi:10.1016/j.jcp.2021.110352</a><button type="button" class="copy-bib">Copy BibTeX</button></span></li>
+    <li data-year="2021" data-topic="multiscale" data-bib="efendiev2021splitting">Y. Efendiev, S.-M. Pun, and P. N. Vabishchevich. <span class="title">Temporal splitting algorithms for non-stationary multiscale problems.</span> Journal of Computational Physics (2021), 110375.
+      <span class="meta"><a href="https://doi.org/10.1016/j.jcp.2021.110375">doi:10.1016/j.jcp.2021.110375</a><button type="button" class="copy-bib">Copy BibTeX</button></span></li>
+    <li data-year="2021" data-topic="multiscale" data-bib="cheung2021oversampling">S. W. Cheung, E. Chung, Y. Efendiev, W.-T. Leung, and S.-M. Pun. <span class="title">Iterative Oversampling Technique for Constraint Energy Minimizing Generalized Multiscale Finite Element Method in the Mixed Formulation.</span> Applied Mathematics and Computation 415, 126622, 2021.
+      <span class="meta"><a href="https://doi.org/10.1016/j.amc.2021.126622">doi:10.1016/j.amc.2021.126622</a><button type="button" class="copy-bib">Copy BibTeX</button></span></li>
+    <li data-year="2022" data-topic="multiscale" data-bib="su2022signorini">X. Su and S.-M. Pun. <span class="title">A multiscale method for the heterogeneous Signorini Problem.</span> Journal of Computational and Applied Mathematics (2022), 114160.
+      <span class="meta"><a href="https://doi.org/10.1016/j.cam.2022.114160">doi:10.1016/j.cam.2022.114160</a><button type="button" class="copy-bib">Copy BibTeX</button></span></li>
+    <li data-year="2022" data-topic="multiscale wave-flow" data-bib="chung2022parabolic">E. Chung, Y. Efendiev, S.-M. Pun, and Z.-C. Zhang. <span class="title">Computational multiscale method for parabolic wave approximations in heterogeneous media.</span> Applied Mathematics and Computation 425, 127044, 2022.
+      <span class="meta"><a href="https://doi.org/10.1016/j.amc.2022.127044">doi:10.1016/j.amc.2022.127044</a><button type="button" class="copy-bib">Copy BibTeX</button></span></li>
+    <li data-year="2023" data-topic="multiscale wave-flow" data-bib="efendiev2023nonlocal">Y. Efendiev, W.-T. Leung, W. Li, S.-M. Pun, and P. N. Vabishchevich. <span class="title">Nonlocal transport equations in multiscale media. Modeling, dememorization, and discretizations.</span> Journal of Computational Physics 472, 111555, 2023.
+      <span class="meta"><a href="https://doi.org/10.1016/j.jcp.2022.111555">doi:10.1016/j.jcp.2022.111555</a><button type="button" class="copy-bib">Copy BibTeX</button></span></li>
+    <li data-year="2023" data-topic="multiscale poroelasticity" data-bib="su2023poroelasticity">X. Su and S.-M. Pun. <span class="title">Fast online adaptive enrichment for poroelasticity with high contrast.</span> Journal of Computational Physics 487, 112171, 2023.
+      <span class="meta"><a href="https://doi.org/10.1016/j.jcp.2023.112171">doi:10.1016/j.jcp.2023.112171</a><button type="button" class="copy-bib">Copy BibTeX</button></span></li>
+    <li data-year="2023" data-topic="multiscale" data-bib="pun2023dg">S.-M. Pun and S. W. Cheung. <span class="title">Online Adaptive Algorithm for Constraint Energy Minimizing Generalized Multiscale Discontinuous Galerkin Method.</span> Multiscale Modeling &amp; Simulation 21 (1) 2023, 168-193.
+      <span class="meta"><a href="https://doi.org/10.1137/21M1402625">doi:10.1137/21M1402625</a><button type="button" class="copy-bib">Copy BibTeX</button></span></li>
+    <li data-year="2023" data-topic="multiscale ml" data-bib="chung2023rl">E. Chung, W.-T. Leung, S.-M. Pun, and Z.-C. Zhang. <span class="title">Multi-agent Reinforcement Learning Aided Sampling Algorithms for a Class of Multiscale Inverse Problems.</span> Journal of Scientific Computing 96.2 (2023): 55.
+      <span class="meta"><a href="https://doi.org/10.1007/s10915-023-02279-2">doi:10.1007/s10915-023-02279-2</a><button type="button" class="copy-bib">Copy BibTeX</button></span></li>
+    <li data-year="2023" data-topic="ml" data-bib="wu2023xc">J. Wu, S.-M. Pun, X. Zheng, and G. Chen. <span class="title">Construct exchange-correlation functional via machine learning.</span> Journal of Chemical Physics 159, 090901 (2023).
+      <span class="meta"><a href="https://doi.org/10.1063/5.0150587">doi:10.1063/5.0150587</a><button type="button" class="copy-bib">Copy BibTeX</button></span></li>
+    <li data-year="2024" data-topic="multiscale poroelasticity" data-bib="su2024explicit">X. Su, W. T. Leung, W. Li, and S.-M. Pun. <span class="title">Partially Explicit Generalized Multiscale Finite Element Methods for Poroelasticity Problem.</span> Journal of Computational and Applied Mathematics 448, 115935, 2024.
+      <span class="meta"><a href="https://doi.org/10.1016/j.cam.2024.115935">doi:10.1016/j.cam.2024.115935</a><button type="button" class="copy-bib">Copy BibTeX</button></span></li>
+  </ol>
+</section>
 
-		Since 2017, Simon has published 20 research papers in different academic journals. Most of them are probably more useful to their authors than to anyone else. 
-		Still, he would like to thank all of his advisors and collaborators with whom he worked for their guidance and help. 
-		
-            <ol>    
-                    <li>E. Chung, S. Pollock and S.-M. Pun. 
-			<I><font color=brown>
-			<!-- Title   --> Goal-oriented adaptivity of mixed GMsFEM for flows in heterogeneous media. </font></I>
-			<!-- Journal --> Computer Methods in Applied Mechanics and Engineering, 323 (2017), pp.151-173.
-		    </li>                    
-                    <li>E. Chung, S.-M. Pun and Z. Zhang. 
-                    <I><font color=brown> 
-			<!-- Title   --> An adaptive dynamically low-dimensional approximation method for multiscale stochastic diffusion equations. </font></I> 
-			<!-- Journal --> Journal of Computational and Applied Mathematics, 393 (2019), pp.302-313.
-                    </li> 
-                    
-                    <li>R. Altmann, E. Chung, R. Maier, D. Peterseim and S.-M. Pun.
-			<I><font color=brown> 
-			<!-- Title   --> Computational multiscale methods for linear heterogeneous poroelasticity.</font></I> 
-			<!-- Journal --> Journal of Computational Mathematics 38 (1) 2020, 41-57.
-		    </li>
-                    <li>E. Chung, S. Pollock and S.-M. Pun. 
-                    <I><font color=brown>
-			<!-- Title   --> Online basis construction for goal-oriented adaptivity in the GMsFEM. </font></I> 
-			<!-- Journal --> Journal of Computational Physics, 393 (2019), pp.59-73. </li> 
+<section id="teaching">
+  <h2>Past Teaching</h2>
+  <h3>At TAMU</h3>
+  <div class="table-scroll"><table>
+    <tr><td>2022 Fall</td><td>Course Instructor, MATH308-511 <a href="Lecture-Notes-DE.pdf">Differential Equations</a></td></tr>
+    <tr><td>2022 Spring</td><td>Course Instructor, MATH304-511 Linear Algebra</td></tr>
+    <tr><td>2021 Spring</td><td>Course Instructor, MATH308-525/528 Differential Equations (online)</td></tr>
+    <tr><td></td><td>Course Instructor, MATH417-502 Numerical Methods (online)</td></tr>
+    <tr><td>2020 Fall</td><td>Course Instructor, MATH251-520 Engineering Mathematics III (online)</td></tr>
+    <tr><td>2020 Spring</td><td>Course Instructor, MATH417-503/504 Numerical Methods</td></tr>
+    <tr><td>2019 Fall</td><td>Course Instructor, MATH251-504 Engineering Mathematics III</td></tr>
+  </table></div>
+  <h3>At CUHK</h3>
+  <div class="table-scroll"><table>
+    <tr><td>2019 Spring</td><td>Teaching assistant, MATH2221 Mathematics Laboratory II</td></tr>
+    <tr><td>2018 Fall</td><td>Teaching assistant, MATH3290 Mathematical Modeling<br>
+      <a href="tutorial_matlab.html">MATLAB review guide</a>; <a href="Social_wealth_distribution.html">Additional example for Simulation</a></td></tr>
+    <tr><td>2018 Spring</td><td>Teaching assistant, MATH2221 Mathematics Laboratory II</td></tr>
+    <tr><td>2017 Fall</td><td>Teaching assistant, MATH3290 Mathematical Modeling</td></tr>
+    <tr><td>2017 Spring</td><td>Teaching assistant, MATH2230 Complex Variables and applications</td></tr>
+    <tr><td>2016 Fall</td><td>Teaching assistant, MATH3290 Mathematical Modeling</td></tr>
+    <tr><td>2015 Fall</td><td>Teaching assistant, MATH3290 Mathematical Modeling</td></tr>
+    <tr><td></td><td>Teaching assistant, MATH2230 Complex Variables and applications</td></tr>
+  </table></div>
+</section>
 
-                    <li>S. Fu, R. Altmann, E. Chung, R. Maier, D. Peterseim and S.-M. Pun. 
-                    <I><font color=brown>
-			<!-- Title   --> Computational multiscale methods for linear heterogeneous poroelasticity with high contrast. </font> </I>                    
-			<!-- Journal --> Journal of Computational Physics, 395 (2019), pp.286-297. </li>
-                    <li>E. Chung and S.-M. Pun.
-                    <I><font color=brown>
-			<!-- Title   --> Online adaptive basis enrichment for mixed CEM-GMsFEM. </font></I>  
-			<!-- Journal --> Multiscale Modeling & Simulation 17 (4) 2019, 1103-1122. </li>
-           	    <li>E. Chung and S.-M. Pun. 
-		    <I><font color=brown> 
-			<!-- Title   --> Computational multiscale methods for first-order wave equation using CEM-GMsFEM. </font></I>
-			<!-- Journal --> Journal of Computational Physics 409, 109359, 2020.</li>
-		    </li>
-		    <li>E. Chung, J. Hu, and S.-M. Pun.
-		    <I><font color=brown> 
-			<!-- Title   --> Convergence of the CEM-GMsFEM for Stokes flows in heterogeneous perforated domains. </font></I> 
-			<!-- Journal --> Journal of Computational and Applied Mathematics (2021), 113327.
-		    </li>
-		    <li>E. Chung, W.-T. Leung, S.-M. Pun, and Z.-C. Zhang. 
-		    <I> <font color=brown> 
-			<!-- Title   --> A multi-stage deep learning based algorithm for multiscale model reduction. </font> </I> 
-			<!-- Journal --> Journal of Computational and Applied Mathematics (2021), 113506. 
-		    </li>
-		    <li> B. Chetverushkin, E. Chung, Y. Efendiev, S.-M. Pun, and Z.-C. Zhang. <I> <font color=brown> 
-			<!-- Title   --> Computational multiscale methods for quasi-gas dynamic equations. </font> </I> 
-			<!-- Journal --> Journal of Computational Physics (2021), 110352. 	
-		    </li>	   
-		    <li> Y. Efendiev, S.-M. Pun, and P. N. Vabishchevich. <I> <font color=brown> 
-			<!-- Title   --> Temporal splitting algorithms for non-stationary multiscale problems. </font> </I>
-			<!-- Journal --> Journal of Computational Physics (2021), 110375.
-		    </li>
-		    <li> S. W. Cheung, E. Chung, Y. Efendiev, W.-T. Leung, and S.-M. Pun. <I> <font color=brown> 
-	      	<!-- Title   --> Iterative Oversampling Technique for Constraint Energy Minimizing Generalized Multiscale Finite Element Method in the Mixed Formulation. </font> </I> 
-			<!-- Journal --> Applied Mathematics and Computation 415, 126622, 2021.
-
-<li> X. Su and S.-M. Pun. <I> <font color=brown> A multiscale method for the heterogeneous Signorini Problem. </font> </I> Journal of Computational and Applied Mathematics (2022), 114160. </li> 	
-<li> E. Chung, Y. Efendiev, S.-M. Pun, and Z.-C. Zhang. <I> <font color=brown> 
-	<!-- Title   --> Computational multiscale methods for parabolic wave approximations in heterogeneous media. </font> </I> 
-	<!-- Journal --> Applied Mathematics and Computation 425, 127044, 2022.  </li>
-	    
-	    <li> Y. Efendiev, W.-T. Leung, W. Li, S.-M. Pun, and P. N. Vabishchevich. <I> <font color=brown> Nonlocal transport equations in multiscale media. Modeling, dememorization, and discretizations. </font> </I>  Journal of Computational Physics 472, 111555, 2023. </li>
-	    <li> X. Su and S.-M. Pun. <I> <font color=brown> Fast online adaptive enrichment for poroelasticity with high contrast. </font> </I> Journal of Computational Physics 487, 112171, 2023.  </li>
-
-	    <li> S.-M. Pun and S. W. Cheung. <I> <font color=brown> 
-			<!-- Title   --> Online Adaptive Algorithm for Constraint Energy Minimizing Generalized Multiscale Discontinuous Galerkin Method.  </font> </I> 
-			<!-- Journal --> Multiscale Modeling & Simulation 21 (1) 2023, 168-193. 
-	    </li>		
-	    <li> E. Chung, W.-T. Leung, S.-M. Pun, and Z.-C. Zhang. <I> <font color=brown> 
-			<!-- Title   --> Multi-agent Reinforcement Learning Aided Sampling Algorithms for a Class of Multiscale Inverse Problems. </font> </I> 
-			<!-- Journal --> Journal of Scientific Computing 96.2 (2023): 55.
-	    </li>		
-<li> J. Wu, S.-M. Pun, X. Zheng, and G. Chen. <I> <font color=brown> Construct Exchange-Correlation Functionals via Machine Learning. </font> </I> Journal of Chemical Physics 159, 090901 (2023). </li>	    
-
-<li> 
-X. Su, W. T. Leung, W. Li, and S.-M. Pun. <I> 
-<font color=brown> Partially Explicit Generalized Multiscale Finite Element Methods for Poroelasticity Problem. </font> 
-</I>
-Journal of Computational and Applied Mathematics 448, 115935, 2024. 
-</li>
-	    
-</ol>
-            <br>
-
-            <hr>
-            <b>Past Teaching</b>
-            <ul>
-
-		<li> At TAMU:
-		</li>
-		<table>
-		<tr> <td> 2022 Fall: </td> <td> Course Instructor, MATH308-511 <a href = "Lecture-Notes-DE.pdf"> Differential Equations. </a> </td> </tr>			
-		<tr> <td> 2022 Spring: </td> <td> Course Instructor, MATH304-511 Linear Algebra. </td> </tr>
- 
-                <tr> <td> 2021 Spring: </td> <td> Course Instructor, MATH308-525/528 Differential Equations (online). </td>	</tr> 
-		<tr ><td> </td> <td> Course Instructor, MATH417-502 Numerical Methods (online).  </td></tr>
-		
-		<tr>
-			<td> 2020 Fall: </td>
-			<td> Course Instructor, MATH251-520 Engineering Mathematics III (online). </td>
-		</tr>
-		<tr>
-			<td> 2020 Spring:</td>
-			<td> Course Instructor, MATH417-503/504 Numerical Methods. </td>
-		</tr>
-		<tr>		
-			<td> 2019 Fall:</td>
-			<td> Course Instructor, MATH251-504 Engineering Mathematics III. </td>
-		</tr>
-		</table>
+<section id="links">
+  <h2>Useful Links</h2>
+  <h3>Academic</h3>
+  <ul class="links">
+    <li><a href="https://www.math.cuhk.edu.hk/conference/camiccm5/">The 5th CAM-ICCM Workshop</a></li>
+    <li><a href="https://hkqai.com/">Hong Kong Quantum AI Lab</a></li>
+    <li><a href="https://www.math.tamu.edu/">Department of Mathematics - TAMU</a></li>
+    <li><a href="https://www.math.cuhk.edu.hk/">Department of Mathematics - CUHK</a></li>
+    <li><a href="https://www.math.cuhk.edu.hk/student-centre/siam-student-chapter/">SIAM Student Chapter - CUHK</a></li>
+    <li><a href="https://mathoverflow.net/">MathOverflow</a></li>
+    <li><a href="https://terrytao.wordpress.com/">Terence Tao's blog</a></li>
+    <li><a href="https://missing.csail.mit.edu/">Missing Semester of CS Education</a></li>
+  </ul>
+  <h3>Personal</h3>
+  <ul class="links">
+    <li><a href="https://www.coronavirus.gov.hk/chi/index.html">HK COVID-19 Page (Something should be remembered)</a></li>
+    <li><a href="https://www.douyin.com/user/MS4wLjABAAAAfvTD5kDIF0f4edMOEXPGVvCdL6JVIusTuoo94EKyAic">Thirteen Tang Live House (Tiktok page)</a></li>
+    <li><a href="https://www.youtube.com/watch?v=OyAvE9aJcrE&amp;pp=ygUP6Kqw6YO95Y-v55m85YWJ">Everyone can shine in right place</a></li>
+    <li><a href="https://www.youtube.com/watch?v=W73UOP-SVfo&amp;pp=ygUP5pyI55CD5LiL55qE5Lq6">Man under the moon</a></li>
+  </ul>
+</section>
 
 
-            <li>
-            At CUHK:
-            </li>
+<footer class="site-footer">
+  <span>Last updated: December 2026</span>
+  <a href="#top">Back to top ↑</a>
+</footer>
+</div>
 
-            <table>
-            <tr>
-                <td>2019 Spring:</td>
-                <td>Teaching assistant, MATH2221 Mathematics Laboratory II. </td>
-            </tr>
+<script>
+(function(){
+  // Theme: follow system by default, remember manual choice.
+  var root=document.documentElement, btn=document.getElementById('theme-toggle');
+  var saved=null; try{saved=localStorage.getItem('theme');}catch(e){}
+  if(saved){root.setAttribute('data-theme',saved);}
+  function current(){return root.getAttribute('data-theme')||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');}
+  function label(){btn.textContent=current()==='dark'?'Light':'Dark';}
+  label();
+  btn.addEventListener('click',function(){
+    var next=current()==='dark'?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('theme',next);}catch(e){}
+    label();
+  });
 
-            <tr>
-                <td>2018 Fall:</td>
-                <td>Teaching assistant, MATH3290 Mathematical Modeling. </td>
-                
-            </tr>
+  // Publication search + year/topic filters.
+  var items=[].slice.call(document.querySelectorAll('#pub-list li'));
+  var search=document.getElementById('pub-search'), year=document.getElementById('pub-year'),
+      count=document.getElementById('pub-count'), topic='';
+  function apply(){
+    var q=search.value.trim().toLowerCase(), shown=0;
+    items.forEach(function(li){
+      var ok=(!q||li.textContent.toLowerCase().indexOf(q)>-1)
+          &&(!year.value||li.getAttribute('data-year')===year.value)
+          &&(!topic||(' '+li.getAttribute('data-topic')+' ').indexOf(' '+topic+' ')>-1);
+      li.style.display=ok?'':'none'; if(ok)shown++;
+    });
+    count.textContent='Showing '+shown+' of '+items.length+' publications';
+  }
+  search.addEventListener('input',apply);
+  year.addEventListener('change',apply);
+  document.querySelectorAll('.chips button').forEach(function(b){
+    b.addEventListener('click',function(){
+      topic=b.getAttribute('data-topic');
+      document.querySelectorAll('.chips button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+      apply();
+    });
+  });
+  apply();
 
-            <tr>
-                    <td> </td>
-                    <td> <a href = "tutorial_matlab.html"> MATLAB review guide; </a> </td>
-            </tr>
-
-            <tr>
-                    <td> </td>
-                    <td> <a href = "Social_wealth_distribution.html"> Additional example for Simulation. </a></td>
-            </tr>
-
-            <tr>
-                <td>2018 Spring:</td>
-                <td>Teaching assistant, MATH2221 Mathematics Laboratory II. </td>
-            </tr>
-            <tr>
-                <td>2017 Fall:</td>
-                <td>Teaching assistant, MATH3290 Mathematical Modeling. </td>
-            </tr>
-            <tr>
-                <td>2017 Spring:</td>
-                <td>Teaching assistant, MATH2230 Complex Variables and applications. </td>
-            </tr>
-            <tr>
-                <td>2016 Fall:</td>
-                <td>Teaching assistant, MATH3290 Mathematical Modeling.</td>
-            <tr>
-                <td>2015 Fall:</td>
-                <td>Teaching assistant, MATH3290 Mathematical Modeling; </td>
-            </tr>
-            <tr>
-                    <td> </td>
-                    <td> Teaching assistant, MATH2230 Complex Variables and applications. </td>
-            </tr>	
-            </table>
-            <hr style="height:0pt; visibility:hidden; margin-bottom:6px;">
-            </ul>
-
-
-            <hr>
-            <b>Useful Links</b>
-            <ul>
-            <li><a href="https://www.math.cuhk.edu.hk/conference/camiccm5/" style="color:blue">The 5th CAM-ICCM Workshop</a>
- 	    <li><a href="https://hkqai.com/" style="color:blue">Hong Kong Quantum AI Lab</a>
-            <li><a href="http://www.math.tamu.edu/" style="color:blue">Department of Mathematics - TAMU</a>
-            <li><a href="http://www.math.cuhk.edu.hk/" style="color:blue">Department of Mathematics - CUHK</a>
-	    <li><a href="https://www.math.cuhk.edu.hk/student-centre/siam-student-chapter/" style="color:blue">SIAM Student Chapter - CUHK</a>
-            <li><a href="http://mathoverflow.net/" style="color:blue">MathOverflow</a>
-            <li><a href="http://terrytao.wordpress.com/" style="color:blue">Terence Tao's blog</a>  
-            <li><a href="https://missing.csail.mit.edu/" style="color:blue">Missing Semester of CS Education</a>
-	    <li><a href="https://www.coronavirus.gov.hk/chi/index.html" style="color:blue">HK COVID-19 Page (Something should be remembered)</a>
-	    <li><a href="https://www.douyin.com/user/MS4wLjABAAAAfvTD5kDIF0f4edMOEXPGVvCdL6JVIusTuoo94EKyAic" style="color:blue"> Thirteen Tang Live House (Tiktok page)</a></li>
-	    <li><a href="https://www.youtube.com/watch?v=OyAvE9aJcrE&pp=ygUP6Kqw6YO95Y-v55m85YWJ" style="color:blue"> Everyone can shine in right place </a></li>
-	    <li><a href="https://www.youtube.com/watch?v=W73UOP-SVfo&pp=ygUP5pyI55CD5LiL55qE5Lq6" style="color:blue"> Man under the moon </a></li>
- </ul>    
-        </div>
-    </body>
+  // Copy BibTeX.
+  var bib={
+chung2017goal:"@article{chung2017goal,\n  author={Chung, E. and Pollock, S. and Pun, S.-M.},\n  title={Goal-oriented adaptivity of mixed {GMsFEM} for flows in heterogeneous media},\n  journal={Computer Methods in Applied Mechanics and Engineering},\n  volume={323}, pages={151--173}, year={2017},\n  doi={10.1016/j.cma.2017.05.019}\n}",
+chung2019adaptive:"@article{chung2019adaptive,\n  author={Chung, E. and Pun, S.-M. and Zhang, Z.},\n  title={An adaptive dynamically low-dimensional approximation method for multiscale stochastic diffusion equations},\n  journal={Journal of Computational and Applied Mathematics},\n  volume={356}, pages={302--313}, year={2019},\n  doi={10.1016/j.cam.2019.02.004}\n}",
+altmann2020poroelasticity:"@article{altmann2020poroelasticity,\n  author={Altmann, R. and Chung, E. and Maier, R. and Peterseim, D. and Pun, S.-M.},\n  title={Computational multiscale methods for linear heterogeneous poroelasticity},\n  journal={Journal of Computational Mathematics},\n  volume={38}, number={1}, pages={41--57}, year={2020},\n  doi={10.4208/jcm.1902-m2018-0186}\n}",
+chung2019online:"@article{chung2019online,\n  author={Chung, E. and Pollock, S. and Pun, S.-M.},\n  title={Online basis construction for goal-oriented adaptivity in the generalized multiscale finite element method},\n  journal={Journal of Computational Physics},\n  volume={393}, pages={59--73}, year={2019},\n  doi={10.1016/j.jcp.2019.05.009}\n}",
+fu2019poroelasticity:"@article{fu2019poroelasticity,\n  author={Fu, S. and Altmann, R. and Chung, E. and Maier, R. and Peterseim, D. and Pun, S.-M.},\n  title={Computational multiscale methods for linear poroelasticity with high contrast},\n  journal={Journal of Computational Physics},\n  volume={395}, pages={286--297}, year={2019},\n  doi={10.1016/j.jcp.2019.06.027}\n}",
+chung2019enrichment:"@article{chung2019enrichment,\n  author={Chung, E. and Pun, S.-M.},\n  title={Online adaptive basis enrichment for mixed {CEM-GMsFEM}},\n  journal={Multiscale Modeling \\& Simulation},\n  volume={17}, number={4}, pages={1103--1122}, year={2019},\n  doi={10.1137/18M1222995}\n}",
+chung2020wave:"@article{chung2020wave,\n  author={Chung, E. and Pun, S.-M.},\n  title={Computational multiscale methods for first-order wave equation using mixed {CEM-GMsFEM}},\n  journal={Journal of Computational Physics},\n  volume={409}, pages={109359}, year={2020},\n  doi={10.1016/j.jcp.2020.109359}\n}",
+chung2021stokes:"@article{chung2021stokes,\n  author={Chung, E. and Hu, J. and Pun, S.-M.},\n  title={Convergence of the {CEM-GMsFEM} for {Stokes} flows in heterogeneous perforated domains},\n  journal={Journal of Computational and Applied Mathematics},\n  volume={389}, pages={113327}, year={2021}\n}",
+chung2021deeplearning:"@article{chung2021deeplearning,\n  author={Chung, E. and Leung, W.-T. and Pun, S.-M. and Zhang, Z.-C.},\n  title={A multi-stage deep learning based algorithm for multiscale model reduction},\n  journal={Journal of Computational and Applied Mathematics},\n  pages={113506}, year={2021},\n  doi={10.1016/j.cam.2021.113506}\n}",
+chetverushkin2021quasigas:"@article{chetverushkin2021quasigas,\n  author={Chetverushkin, B. and Chung, E. and Efendiev, Y. and Pun, S.-M. and Zhang, Z.-C.},\n  title={Computational multiscale methods for quasi-gas dynamic equations},\n  journal={Journal of Computational Physics},\n  pages={110352}, year={2021},\n  doi={10.1016/j.jcp.2021.110352}\n}",
+efendiev2021splitting:"@article{efendiev2021splitting,\n  author={Efendiev, Y. and Pun, S.-M. and Vabishchevich, P. N.},\n  title={Temporal splitting algorithms for non-stationary multiscale problems},\n  journal={Journal of Computational Physics},\n  pages={110375}, year={2021},\n  doi={10.1016/j.jcp.2021.110375}\n}",
+cheung2021oversampling:"@article{cheung2021oversampling,\n  author={Cheung, S. W. and Chung, E. and Efendiev, Y. and Leung, W.-T. and Pun, S.-M.},\n  title={Iterative Oversampling Technique for Constraint Energy Minimizing Generalized Multiscale Finite Element Method in the Mixed Formulation},\n  journal={Applied Mathematics and Computation},\n  volume={415}, pages={126622}, year={2021},\n  doi={10.1016/j.amc.2021.126622}\n}",
+su2022signorini:"@article{su2022signorini,\n  author={Su, X. and Pun, S.-M.},\n  title={A multiscale method for the heterogeneous {Signorini} Problem},\n  journal={Journal of Computational and Applied Mathematics},\n  pages={114160}, year={2022},\n  doi={10.1016/j.cam.2022.114160}\n}",
+chung2022parabolic:"@article{chung2022parabolic,\n  author={Chung, E. and Efendiev, Y. and Pun, S.-M. and Zhang, Z.-C.},\n  title={Computational multiscale method for parabolic wave approximations in heterogeneous media},\n  journal={Applied Mathematics and Computation},\n  volume={425}, pages={127044}, year={2022},\n  doi={10.1016/j.amc.2022.127044}\n}",
+efendiev2023nonlocal:"@article{efendiev2023nonlocal,\n  author={Efendiev, Y. and Leung, W.-T. and Li, W. and Pun, S.-M. and Vabishchevich, P. N.},\n  title={Nonlocal transport equations in multiscale media. Modeling, dememorization, and discretizations},\n  journal={Journal of Computational Physics},\n  volume={472}, pages={111555}, year={2023},\n  doi={10.1016/j.jcp.2022.111555}\n}",
+su2023poroelasticity:"@article{su2023poroelasticity,\n  author={Su, X. and Pun, S.-M.},\n  title={Fast online adaptive enrichment for poroelasticity with high contrast},\n  journal={Journal of Computational Physics},\n  volume={487}, pages={112171}, year={2023},\n  doi={10.1016/j.jcp.2023.112171}\n}",
+pun2023dg:"@article{pun2023dg,\n  author={Pun, S.-M. and Cheung, S. W.},\n  title={Online Adaptive Algorithm for Constraint Energy Minimizing Generalized Multiscale Discontinuous Galerkin Method},\n  journal={Multiscale Modeling \\& Simulation},\n  volume={21}, number={1}, pages={168--193}, year={2023},\n  doi={10.1137/21M1402625}\n}",
+chung2023rl:"@article{chung2023rl,\n  author={Chung, E. and Leung, W.-T. and Pun, S.-M. and Zhang, Z.-C.},\n  title={Multi-agent Reinforcement Learning Aided Sampling Algorithms for a Class of Multiscale Inverse Problems},\n  journal={Journal of Scientific Computing},\n  volume={96}, number={2}, pages={55}, year={2023},\n  doi={10.1007/s10915-023-02279-2}\n}",
+wu2023xc:"@article{wu2023xc,\n  author={Wu, J. and Pun, S.-M. and Zheng, X. and Chen, G.},\n  title={Construct exchange-correlation functional via machine learning},\n  journal={Journal of Chemical Physics},\n  volume={159}, pages={090901}, year={2023},\n  doi={10.1063/5.0150587}\n}",
+su2024explicit:"@article{su2024explicit,\n  author={Su, X. and Leung, W. T. and Li, W. and Pun, S.-M.},\n  title={Partially Explicit Generalized Multiscale Finite Element Methods for Poroelasticity Problem},\n  journal={Journal of Computational and Applied Mathematics},\n  volume={448}, pages={115935}, year={2024},\n  doi={10.1016/j.cam.2024.115935}\n}"
+  };
+  document.querySelectorAll('.copy-bib').forEach(function(b){
+    b.addEventListener('click',function(){
+      var key=b.closest('li').getAttribute('data-bib'), text=bib[key];
+      function done(){b.textContent='Copied ✓';setTimeout(function(){b.textContent='Copy BibTeX';},1600);}
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done,function(){fallback();});
+      }else{fallback();}
+      function fallback(){
+        var ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);
+        ta.select();try{document.execCommand('copy');done();}catch(e){}document.body.removeChild(ta);
+      }
+    });
+  });
+})();
+</script>
+</body>
 </html>
-
